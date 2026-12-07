@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/changelog-ai-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/changelog-ai-mcp.html)
 
 # Changelog Ai MCP
 
@@ -78,9 +77,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 Each tier above the free self-host adds HMAC-signed attestations verifiable at
 `verify.meok.ai`. Linux Foundation governance on the A2A spine means EU regulated
 buyers can deploy without vendor-lock-in objections.
-
-
-
 
 ## Configuration
 

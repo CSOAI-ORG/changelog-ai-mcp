@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "changelog-ai-mcp"
-version = "1.0.11"
+version = "1.0.12"
 readme = "README.md"
 description = "AI-powered changelog ai MCP server for agents. Supports parse changelog, generate entry, bump version. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-changelog-ai-mcp = "server:main"
-changelog_ai_mcp = "server:main"
+changelog-ai-mcp = "changelog_ai_mcp.server:main"
+changelog_ai_mcp = "changelog_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["changelog_ai_mcp"]
